@@ -2,7 +2,7 @@
 // CONFIGURACIÓN GENERAL DE CASA NOBEL
 // =========================================================
 // Reemplazá este número por el WhatsApp real de Casa Nobel (con código de país 549)
-const WHATSAPP_NUMBER = "345 428-8991";
+const WHATSAPP_NUMBER = "3454288991";
 
 // Base de datos de productos (Fácil de ampliar agregando nuevos objetos)
 const PRODUCTS = [
@@ -26,66 +26,75 @@ const PRODUCTS = [
     },
     {
         id: 3,
-        name: "Smartwatch Nobel Fit Pro AMOLED",
+        name: "Casio MTP-1215A-2A",
         category: "relojes",
-        brand: "Smartwatch",
-        price: 115000,
-        image: "https://images.unsplash.com/photo-1579586337278-3befd40fd17a?auto=format&fit=crop&w=600&q=80",
-        description: "Pantalla AMOLED HD, llamadas Bluetooth, monitoreo cardíaco, oxígeno en sangre y batería de 10 días."
+        brand: "Casio",
+        price: "Consultar precio",
+        image: "Productos fotos/Casio3.jpg",
+        description: "Diseño retro con personalidad, pantalla analógica-digital, doble horario, cronómetro, alarma y correa de acero inoxidable. Un modelo unisex ideal para destacar con estilo.",
     },
     {
         id: 4,
-        name: "Festina Chronograph Acero Azul",
+        name: "Casio MTP-1183G-7A",
         category: "relojes",
-        brand: "Festina",
-        price: 260000,
-        image: "https://images.unsplash.com/photo-1522312346375-d1a52e2b99b3?auto=format&fit=crop&w=600&q=80",
-        description: "Cronógrafo de precisión suiza, caja de acero inoxidable 316L y cristal mineral reforzado."
+        brand: "Casio",
+        price: "Consultar precio",
+        image: "Productos fotos/casio4.jpg",
+        description: "Diseño clásico de dos tonos, con detalles dorados y plateados. Cuenta con movimiento de cuarzo, indicador de fecha, malla de acero inoxidable y cristal mineral. Elegancia y distinción para cualquier ocasión.",
+    },
+    {
+        id: 4,
+        name: "Casio MTP-1370G",
+        category: "relojes",
+        brand: "Casio",
+        price: "Consultar precio",
+        image: "Productos fotos/casio5.jpg",
+        description: "Diseño elegante con acabado dorado y estilo clásico. Cuenta con movimiento de cuarzo, indicador de día y fecha, cristal mineral y resistencia al agua de hasta 50 metros. Ideal para destacar en cualquier ocasión.."
     },
     {
         id: 5,
-        name: "Seiko 5 Sports Automático",
+        name: "Casio MTP-V005D-7B4",
         category: "relojes",
-        brand: "Seiko",
-        price: 390000,
-        image: "https://images.unsplash.com/photo-1614164185128-e4ec99c436d7?auto=format&fit=crop&w=600&q=80",
-        description: "Movimiento automático japonés sin pila, bisel giratorio unidireccional y fondo transparente."
+        brand: "Casio",
+        price: "Consultar precio",
+        image: "Productos fotos/casio6.jpg",
+        description: "Diseño clásico y elegante, con caja y malla de acero inoxidable. Cuenta con movimiento de cuarzo, tres agujas, cristal mineral y resistencia al agua. Ideal para el uso diario."
     },
     {
         id: 6,
-        name: "Lentes Ray-Ban Aviator Classic",
+        name: "Casio MTP-VD01D",
         category: "lentes",
-        brand: "Ray-Ban",
-        price: 210000,
-        image: "https://images.unsplash.com/photo-1572635196237-14b3f281503f?auto=format&fit=crop&w=600&q=80",
-        description: "Montura metálica dorada ultraliviana con cristales G-15 polarizados y protección UV400 total."
+        brand: "Casio",
+        price: "Consultar precio",
+        image: "Productos fotos/casio7.jpg",
+        description: "Diseño deportivo y elegante, con caja y malla de acero inoxidable. Cuenta con movimiento de cuarzo, indicador de fecha, cristal mineral y resistencia al agua de hasta 50 metros. Ideal para un estilo moderno y versátil."
     },
     {
         id: 7,
-        name: "Lentes Ray-Ban Wayfarer Black",
-        category: "lentes",
-        brand: "Ray-Ban",
-        price: 198000,
-        image: "https://images.unsplash.com/photo-1511499767150-a48a237f0083?auto=format&fit=crop&w=600&q=80",
-        description: "Diseño atemporal en acetato de alta densidad con bisagras reforzadas y estuche original."
+        name: "Casio MTP-1215A-7A",
+        category: "relojes",
+        brand: "Casio",
+        price: "Consulte precio",
+        image: "Productos fotos/casio8.jpg",
+        description: "Diseño clásico y elegante, con caja y malla de acero inoxidable. Cuenta con movimiento de cuarzo, tres agujas, indicador de fecha y cristal mineral. Ideal para un estilo distinguido y el uso diario."
     },
     {
         id: 8,
-        name: "Lentes Spy Helm Polarizados",
-        category: "lentes",
-        brand: "Spy",
-        price: 125000,
-        image: "https://images.unsplash.com/photo-1577803645773-f96470509666?auto=format&fit=crop&w=600&q=80",
-        description: "Tecnología Happy Lens que mejora el contraste y el color, armazón Grilamid súper resistente."
+        name: "Casio MTP-V006D-1B2",
+        category: "relojes",
+        brand: "Casio",
+        price: "Consultar precio",
+        image: "Productos fotos/casio9.jpg",
+        description: "Diseño clásico y elegante, con esfera negra, caja y malla de acero inoxidable. Cuenta con movimiento de cuarzo, indicador de día y fecha, tres agujas y cristal mineral. Ideal para un estilo sofisticado y versátil."
     },
     {
         id: 9,
-        name: "Lentes Oakley Holbrook Matte",
-        category: "lentes",
-        brand: "Oakley",
-        price: 230000,
-        image: "https://images.unsplash.com/photo-1509695507497-903c140c43b0?auto=format&fit=crop&w=600&q=80",
-        description: "Lentes Prizm con óptica de alta definición, ideales para conducción y actividades al aire libre."
+        name: "Casio MTP-1215A-1A",
+        category: "relojes",
+        brand: "Casio",
+        price: "Consultar precio",
+        image: "Productos fotos/casio10.jpg",
+        description: "Diseño clásico y elegante, con esfera negra, caja y malla de acero inoxidable. Cuenta con movimiento de cuarzo, tres agujas, indicador de fecha y cristal mineral. Ideal para un estilo sofisticado y versátil."
     },
     {
         id: 10,
