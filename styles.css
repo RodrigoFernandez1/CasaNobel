@@ -41,6 +41,23 @@ h1, h2, h3, h4, .brand-name {
     font-family: 'Montserrat', sans-serif;
 }
 
+.logo-icon {
+    width: 44px;
+    height: 44px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    background: transparent;
+    border: none;
+    border-radius: 0;
+}
+
+.logo-icon img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
 .container {
     max-width: 1240px;
     margin: 0 auto;
