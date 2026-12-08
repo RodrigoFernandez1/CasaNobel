@@ -2,27 +2,27 @@
 // CONFIGURACIÓN GENERAL DE CASA NOBEL
 // =========================================================
 // Reemplazá este número por el WhatsApp real de Casa Nobel (con código de país 549)
-const WHATSAPP_NUMBER = "5491100000000";
+const WHATSAPP_NUMBER = "345 428-8991";
 
 // Base de datos de productos (Fácil de ampliar agregando nuevos objetos)
 const PRODUCTS = [
     {
         id: 1,
-        name: "Casio G-Shock GA-2100 Carbon Core",
+        name: "Casio MTP-1215A-2A",
         category: "relojes",
         brand: "Casio",
-        price: 185000,
-        image: "https://images.unsplash.com/photo-1542496658-e33a6d0d50f6?auto=format&fit=crop&w=600&q=80",
-        description: "Resistente a impactos, sumergible 200m, cronómetro, luz LED doble y diseño octogonal icónico."
+        price: "Consultar precio",
+        image: "Productos fotos/Casio1.jpg",
+        description: "Diseño clásico y elegante, con caja y malla de acero inoxidable. Cuenta con movimiento de cuarzo, indicador de fecha y cristal mineral.",
     },
     {
         id: 2,
-        name: "Casio Vintage A168WA Dorado/Acero",
+        name: "Casio MTP-V005D-2B4",
         category: "relojes",
         brand: "Casio",
-        price: 78000,
-        image: "https://images.unsplash.com/photo-1524805444758-089113d48a6d?auto=format&fit=crop&w=600&q=80",
-        description: "Clásico retro digital con iluminación electroluminiscente, alarma diaria y malla ajustable."
+        price: "Consultar precio",
+        image: "Productos fotos/Casio2.jpg",
+        description: "Diseño moderno y elegante, con caja y malla de acero inoxidable. Cuenta con movimiento de cuarzo, tres agujas y cristal mineral, ideal para el uso diario."
     },
     {
         id: 3,
@@ -128,6 +128,10 @@ window.addEventListener("scroll", () => {
 // RENDERIZADO DE PRODUCTOS Y FILTROS
 // =========================================================
 function formatPrice(value) {
+    if (value === null || value === undefined || value === 0) {
+        return "Consultar precio";
+    }
+
     return new Intl.NumberFormat("es-AR", {
         style: "currency",
         currency: "ARS",
