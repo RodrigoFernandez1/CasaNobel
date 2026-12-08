@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Casa Nobel | Relojería, Óptica y Accesorios</title>
+    <link rel="stylesheet" href="styles.css">
+    <!-- Font Awesome para íconos modernos -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <!-- Google Fonts: Montserrat y Plus Jakarta Sans -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Barra Superior Informativa -->
+    <div class="top-announcement">
+        <span><i class="fa-solid fa-truck-fast"></i> Envíos a todo el país por Andreani y Correo Argentino</span>
+        <span class="divider">|</span>
+        <span><i class="fa-solid fa-shield-halved"></i> Compra 100% segura — Protegemos tus datos</span>
+    </div>
+
+    <!-- Header / Barra de Navegación (Sticky al hacer scroll) -->
+    <header class="navbar" id="navbar">
+        <div class="container nav-container">
+            <!-- Logo -->
+            <a href="#inicio" class="brand-logo" onclick="resetFilters()">
+                <div class="logo-icon">CN</div>
+                <div class="logo-text">
+                    <span class="brand-name">CASA NOBEL</span>
+                    <span class="brand-sub">RELOJERÍA & ÓPTICA</span>
+                </div>
+            </a>
+
+            <!-- Buscador en tiempo real -->
+            <div class="search-bar">
+                <i class="fa-solid fa-magnifying-glass search-icon"></i>
+                <input type="text" id="searchInput" placeholder="Buscar Casio, Ray-Ban, Smartwatch..." autocomplete="off">
+                <button id="clearSearch" class="clear-btn" title="Limpiar búsqueda"><i class="fa-solid fa-xmark"></i></button>
+            </div>
+
+            <!-- Menú de Navegación -->
+            <nav class="nav-links" id="navLinks">
+                <a href="#inicio" class="nav-item active" onclick="resetFilters()">Inicio</a>
+
+                <!-- Menú Desplegable Productos (Carpetas y Subcarpetas) -->
+                <div class="dropdown">
+                    <button class="nav-item dropdown-trigger" id="productosMenuBtn">
+                        Productos <i class="fa-solid fa-chevron-down"></i>
+                    </button>
+                    <div class="dropdown-menu">
+                        <a href="#catalogo" class="dropdown-link" onclick="filterByCategory('all', 'Todos los Productos')">
+                            <i class="fa-solid fa-border-all"></i> General (Ver Todo)
+                        </a>
+                        
+                        <!-- Carpeta Relojes -->
+                        <div class="dropdown-submenu">
+                            <a href="#catalogo" class="dropdown-link has-sub" onclick="filterByCategory('relojes', 'Relojería y Smartwatch')">
+                                <span><i class="fa-regular fa-clock"></i> Relojes</span>
+                                <i class="fa-solid fa-chevron-right"></i>
+                            </a>
+                            <div class="submenu">
+                                <a href="#catalogo" onclick="filterBySubcategory('relojes', 'Casio', 'Relojes Casio')">Casio</a>
+                                <a href="#catalogo" onclick="filterBySubcategory('relojes', 'Festina', 'Relojes Festina')">Festina</a>
+                                <a href="#catalogo" onclick="filterBySubcategory('relojes', 'Seiko', 'Relojes Seiko')">Seiko</a>
+                                <a href="#catalogo" onclick="filterBySubcategory('relojes', 'Tommy Hilfiger', 'Relojes Tommy Hilfiger')">Tommy Hilfiger</a>
+                                <a href="#catalogo" onclick="filterBySubcategory('relojes', 'Smartwatch', 'Relojes Inteligentes (Smartwatch)')">Smartwatch</a>
+                            </div>
+                        </div>
+
+                        <!-- Carpeta Lentes -->
+                        <div class="dropdown-submenu">
+                            <a href="#catalogo" class="dropdown-link has-sub" onclick="filterByCategory('lentes', 'Óptica y Lentes de Sol')">
+                                <span><i class="fa-solid fa-glasses"></i> Lentes</span>
+                                <i class="fa-solid fa-chevron-right"></i>
+                            </a>
+                            <div class="submenu">
+                                <a href="#catalogo" onclick="filterBySubcategory('lentes', 'Ray-Ban', 'Lentes Ray-Ban')">Ray-Ban</a>
+                                <a href="#catalogo" onclick="filterBySubcategory('lentes', 'Spy', 'Lentes Spy')">Spy</a>
+                                <a href="#catalogo" onclick="filterBySubcategory('lentes', 'Oakley', 'Lentes Oakley')">Oakley</a>
+                                <a href="#catalogo" onclick="filterBySubcategory('lentes', 'Rusty', 'Lentes Rusty')">Rusty</a>
+                            </div>
+                        </div>
+
+                        <!-- Carpeta Accesorios / Más categorías -->
+                        <a href="#catalogo" class="dropdown-link" onclick="filterByCategory('accesorios', 'Joyería y Accesorios')">
+                            <i class="fa-regular fa-gem"></i> Joyería y Accesorios
+                        </a>
+                    </div>
+                </div>
+
+                <a href="#contacto" class="nav-item">Contacto</a>
+            </nav>
+
+            <!-- Botón Menú Móvil -->
+            <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Abrir menú">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Sección Hero (Inicio) -->
+    <section id="inicio" class="hero">
+        <div class="container hero-grid">
+            <div class="hero-content">
+                <span class="hero-badge"><i class="fa-solid fa-award"></i> Tradición y Calidad Garantizada</span>
+                <h1>Elegancia y precisión en cada detalle, <span>sin salir de tu casa.</span></h1>
+                <p>Descubrí nuestra colección oficial de relojería, smartwatch y lentes de primeras marcas. Comprá online de forma rápida, segura y recibilo en cualquier punto del país.</p>
+                <div class="hero-actions">
+                    <a href="#catalogo" class="btn btn-primary" onclick="resetFilters()">Explorar Catálogo</a>
+                    <a href="#contacto" class="btn btn-outline">Medios de Pago y Envío</a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="hero-card-showcase">
+                    <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=800&q=80" alt="Reloj Casa Nobel">
+                    <div class="floating-tag">
+                        <i class="fa-solid fa-circle-check"></i>
+                        <div>
+                            <strong>Garantía Oficial</strong>
+                            <span>Envíos a toda Argentina</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Banner de Confianza (Envíos y Compra Segura) -->
+    <section class="trust-bar">
+        <div class="container trust-grid">
+            <div class="trust-item">
+                <div class="trust-icon"><i class="fa-solid fa-house-chimney-user"></i></div>
+                <div>
+                    <h3>Comprá sin salir de tu casa</h3>
+                    <p>Elegí tu producto online y te asesoramos al instante.</p>
+                </div>
+            </div>
+            <div class="trust-item">
+                <div class="trust-icon"><i class="fa-solid fa-truck-ramp-box"></i></div>
+                <div>
+                    <h3>Envíos a todo el país</h3>
+                    <p>Despachos seguros por <strong>Andreani</strong> y <strong>Correo Argentino</strong>.</p>
+                </div>
+            </div>
+            <div class="trust-item">
+                <div class="trust-icon"><i class="fa-solid fa-user-shield"></i></div>
+                <div>
+                    <h3>Compra 100% Segura</h3>
+                    <p>Protegemos tus datos y garantizamos cada artículo.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Catálogo Completo y Filtros -->
+    <main id="catalogo" class="catalog-section">
+        <div class="container">
+            <div class="catalog-header">
+                <div>
+                    <span class="section-subtitle">CATÁLOGO ONLINE</span>
+                    <h2 id="catalogTitle">Todos los Productos</h2>
+                </div>
+                <p id="resultsCount" class="results-count">Mostrando todos los artículos</p>
+            </div>
+
+            <!-- Pestañas Rápidas de Categorías y Marcas -->
+            <div class="filter-controls">
+                <div class="category-pills" id="categoryPills">
+                    <button class="pill active" data-cat="all" onclick="filterByCategory('all', 'Todos los Productos')">Todos</button>
+                    <button class="pill" data-cat="relojes" onclick="filterByCategory('relojes', 'Relojes y Smartwatch')">Relojes</button>
+                    <button class="pill" data-cat="lentes" onclick="filterByCategory('lentes', 'Lentes de Sol y Óptica')">Lentes</button>
+                    <button class="pill" data-cat="accesorios" onclick="filterByCategory('accesorios', 'Joyería y Accesorios')">Accesorios</button>
+                </div>
+
+                <!-- Subfiltros dinámicos por marca -->
+                <div class="brand-pills" id="brandPills"></div>
+            </div>
+
+            <!-- Grilla de Productos -->
+            <div class="products-grid" id="productsGrid">
+                <!-- Se renderiza dinámicamente con JavaScript -->
+            </div>
+
+            <!-- Estado sin resultados -->
+            <div class="empty-state hidden" id="emptyState">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <h3>No encontramos productos con ese criterio</h3>
+                <p>Probá buscando otra marca como "Casio", "Ray-Ban" o "Smartwatch".</p>
+                <button class="btn btn-primary" onclick="resetFilters()">Ver todos los productos</button>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer: Contacto, Redes Sociales, Medios de Pago y Envíos -->
+    <footer id="contacto" class="footer">
+        <div class="container footer-grid">
+            <!-- Columna 1: Marca y Contacto -->
+            <div class="footer-col">
+                <div class="brand-logo footer-logo">
+                    <div class="logo-icon">CN</div>
+                    <div class="logo-text">
+                        <span class="brand-name">CASA NOBEL</span>
+                        <span class="brand-sub">RELOJERÍA & ÓPTICA</span>
+                    </div>
+                </div>
+                <p class="footer-desc">Tu tienda de confianza en relojería, lentes y accesorios. Atención personalizada y envíos a cada rincón de Argentina.</p>
+                <ul class="contact-list">
+                    <li><i class="fa-solid fa-location-dot"></i> Atención Online y Local Comercial — Argentina</li>
+                    <li><i class="fa-brands fa-whatsapp"></i> +54 9 11 0000-0000 (Atención directa)</li>
+                    <li><i class="fa-regular fa-envelope"></i> contacto@casanobel.com.ar</li>
+                </ul>
+                <div class="social-links">
+                    <a href="https://instagram.com" target="_blank" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="https://facebook.com" target="_blank" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="https://tiktok.com" target="_blank" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+                </div>
+            </div>
+
+            <!-- Columna 2: Carpetas de Productos -->
+            <div class="footer-col">
+                <h4>Categorías</h4>
+                <ul class="footer-links">
+                    <li><a href="#catalogo" onclick="filterByCategory('all', 'Todos los Productos')">Catálogo General</a></li>
+                    <li><a href="#catalogo" onclick="filterBySubcategory('relojes', 'Casio', 'Relojes Casio')">Relojes Casio</a></li>
+                    <li><a href="#catalogo" onclick="filterBySubcategory('relojes', 'Smartwatch', 'Relojes Inteligentes (Smartwatch)')">Smartwatch</a></li>
+                    <li><a href="#catalogo" onclick="filterBySubcategory('lentes', 'Ray-Ban', 'Lentes Ray-Ban')">Lentes Ray-Ban</a></li>
+                    <li><a href="#catalogo" onclick="filterBySubcategory('lentes', 'Spy', 'Lentes Spy')">Lentes Spy</a></li>
+                </ul>
+            </div>
+
+            <!-- Columna 3: Medios de Pago -->
+            <div class="footer-col">
+                <h4>Medios de Pago</h4>
+                <p class="small-note">Pagá en cuotas o al contado con total seguridad:</p>
+                <div class="badges-grid">
+                    <span class="pay-badge"><i class="fa-solid fa-handshake-simple"></i> Mercado Pago</span>
+                    <span class="pay-badge"><i class="fa-brands fa-cc-visa"></i> Visa</span>
+                    <span class="pay-badge"><i class="fa-brands fa-cc-mastercard"></i> Mastercard</span>
+                    <span class="pay-badge"><i class="fa-solid fa-credit-card"></i> Naranja X</span>
+                    <span class="pay-badge"><i class="fa-solid fa-building-columns"></i> Transferencia</span>
+                    <span class="pay-badge"><i class="fa-solid fa-money-bill-wave"></i> Efectivo</span>
+                </div>
+            </div>
+
+            <!-- Columna 4: Medios de Envío -->
+            <div class="footer-col">
+                <h4>Medios de Envío</h4>
+                <p class="small-note">Despachamos tu pedido protegido a todo el país:</p>
+                <div class="shipping-cards">
+                    <div class="shipping-box">
+                        <i class="fa-solid fa-truck-fast"></i>
+                        <div>
+                            <strong>Andreani</strong>
+                            <span>Envío a domicilio o sucursal</span>
+                        </div>
+                    </div>
+                    <div class="shipping-box">
+                        <i class="fa-solid fa-box-open"></i>
+                        <div>
+                            <strong>Correo Argentino</strong>
+                            <span>Cobertura nacional garantizada</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2026 Casa Nobel. Todos los derechos reservados. Compra segura y protección de datos garantizada.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Botón Flotante Fijo de WhatsApp (Esquina inferior derecha) -->
+    <a href="https://wa.me/5491100000000?text=Hola%20Casa%20Nobel!%20Quisiera%20hacer%20una%20consulta%20sobre%20sus%20productos." 
+       class="whatsapp-float" 
+       target="_blank" 
+       rel="noopener noreferrer" 
+       aria-label="Contactar por WhatsApp">
+        <i class="fa-brands fa-whatsapp"></i>
+        <span class="wa-tooltip">¿Necesitás ayuda? Escribinos</span>
+    </a>
+
+    <!-- Modal de Detalle Rápido del Producto -->
+    <div class="modal-overlay hidden" id="productModal">
+        <div class="modal-card">
+            <button class="modal-close" id="closeModal"><i class="fa-solid fa-xmark"></i></button>
+            <div class="modal-body" id="modalBody"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
