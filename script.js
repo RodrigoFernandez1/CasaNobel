@@ -96,15 +96,37 @@ const PRODUCTS = [
         image: "Productos fotos/casio10.jpg",
         description: "Diseño clásico y elegante, con esfera negra, caja y malla de acero inoxidable. Cuenta con movimiento de cuarzo, tres agujas, indicador de fecha y cristal mineral. Ideal para un estilo sofisticado y versátil."
     },
-    {
+
+    // --- knock out ---
+        {
         id: 10,
-        name: "Pulsera Eslabones Acero Quirúrgico",
-        category: "accesorios",
-        brand: "Casa Nobel",
-        price: 45000,
-        image: "https://images.unsplash.com/photo-1611591437281-460bfbe1220a?auto=format&fit=crop&w=600&q=80",
-        description: "Acero quirúrgico 316L hipoalergénico con cierre de seguridad reforzado y presentación de regalo."
-    }
+        name: "Knock out KN2615-043",
+        category: "relojes",
+        brand: "Knock out",
+        price: "Consultar precio",
+        image: "Productos fotos/knockout1.jpg",
+        description: "Diseño clásico y elegante, con caja metálica y correa de simil cuero. Cuenta con movimiento analógico y calendario, ideal para un estilo sofisticado y versátil.  "
+    },
+    {
+        id: 11,
+        name: "Knock out kn2602",
+        category: "relojes",
+        brand: "Knock out",
+        price: "Consultar precio",
+        image: "Productos fotos/knockout2.jpg",
+        description: "Diseño clásico y elegante, con caja metálica y correa de simil cuero. Cuenta con movimiento analógico de cuarzo y cristal reforzado. Ideal para quienes buscan un estilo sobrio y distinguido."
+    },
+
+    // --- LENTES INTELIGENTES ---
+    {
+        id: 32,
+        name: "AI Glasses AIMB-G2",
+        category: "tecnologia",
+        brand: "AIMB",
+        price: "Consultar precio",
+        image: "https://ohosunshine.com/cdn/shop/files/Edge__Matt_Black_Blue_Mirror_Polarized_Lenses_128GB.jpg?v=1794297231&width=5760",
+        description: "Cámara, audio e inteligencia artificial en un diseño liviano y moderno. Una nueva manera de conectarte con el mundo.",
+    },
 ];
 
 // Estado de filtros actuales
