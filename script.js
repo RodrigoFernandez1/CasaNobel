@@ -30,7 +30,7 @@ const PRODUCTS = [
         category: "relojes",
         brand: "Casio",
         price: "Consultar precio",
-        image: "Productos fotos/Casio3.jpg",
+        image: "",
         description: "Diseño retro con personalidad, pantalla analógica-digital, doble horario, cronómetro, alarma y correa de acero inoxidable. Un modelo unisex ideal para destacar con estilo.",
     },
     {
