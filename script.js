@@ -21,7 +21,7 @@ const PRODUCTS = [
         category: "relojes",
         brand: "Casio",
         price: "Consultar precio",
-        image: "Productos fotos/Casio2.jpg",
+        image: "Productos fotos/casio2.jpg",
         description: "Diseño moderno y elegante, con caja y malla de acero inoxidable. Cuenta con movimiento de cuarzo, tres agujas y cristal mineral, ideal para el uso diario.",
     },
     {
@@ -30,7 +30,7 @@ const PRODUCTS = [
         category: "relojes",
         brand: "Casio",
         price: "Consultar precio",
-        image: "",
+        image: "Productos fotos/casio3.jpg",
         description: "Diseño retro con personalidad, pantalla analógica-digital, doble horario, cronómetro, alarma y correa de acero inoxidable. Un modelo unisex ideal para destacar con estilo.",
     },
     {
