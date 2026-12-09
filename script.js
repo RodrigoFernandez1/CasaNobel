@@ -22,7 +22,7 @@ const PRODUCTS = [
         brand: "Casio",
         price: "Consultar precio",
         image: "Productos fotos/Casio2.jpg",
-        description: "Diseño moderno y elegante, con caja y malla de acero inoxidable. Cuenta con movimiento de cuarzo, tres agujas y cristal mineral, ideal para el uso diario."
+        description: "Diseño moderno y elegante, con caja y malla de acero inoxidable. Cuenta con movimiento de cuarzo, tres agujas y cristal mineral, ideal para el uso diario.",
     },
     {
         id: 3,
