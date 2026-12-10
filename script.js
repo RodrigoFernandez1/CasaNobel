@@ -181,7 +181,7 @@ const PRODUCTS = [
 
     // --- LENTES INTELIGENTES ---
     {
-        id: 32,
+        id: 17,
         name: "AI Glasses AIMB-G2",
         category: "lentes",
         brand: "AI Glasses",
