@@ -6,6 +6,8 @@ const WHATSAPP_NUMBER = "3454288991";
 
 // Base de datos de productos (Fácil de ampliar agregando nuevos objetos)
 const PRODUCTS = [
+
+    // --- RELOJES CASIO ---
     {
         id: 1,
         name: "Casio MTP-1215A-2A",
@@ -63,7 +65,7 @@ const PRODUCTS = [
     {
         id: 6,
         name: "Casio MTP-VD01D",
-        category: "lentes",
+        category: "relojes",
         brand: "Casio",
         price: "Consultar precio",
         image: "Productos fotos/casio7.jpg",
@@ -97,7 +99,7 @@ const PRODUCTS = [
         description: "Diseño clásico y elegante, con esfera negra, caja y malla de acero inoxidable. Cuenta con movimiento de cuarzo, tres agujas, indicador de fecha y cristal mineral. Ideal para un estilo sofisticado y versátil."
     },
 
-    // --- knock out ---
+    // --- RELOJES KNOCK OUT ---
         {
         id: 10,
         name: "Knock out KN2615-043",
@@ -116,15 +118,75 @@ const PRODUCTS = [
         image: "Productos fotos/knockout2.jpg",
         description: "Diseño clásico y elegante, con caja metálica y correa de simil cuero. Cuenta con movimiento analógico de cuarzo y cristal reforzado. Ideal para quienes buscan un estilo sobrio y distinguido."
     },
+    {
+        id: 12,
+        name: "Analógico Knock Out – Correa de Cuero Marrón",
+        category: "relojes",
+        brand: "Knock out",
+        price: "Consultar precio",
+        image: "Productos fotos/knockout3.jpg",
+        description: "Diseño urbano y moderno con caja plateada, cuadrante claro con índices en relieve, doble calendario (día y fecha) y correa de cuero marrón con costuras al tono. Ideal para uso diario."
+    },
+    {
+        id: 13,
+        name: "Analógico Knock Out – Correa de Cuero Azul",
+        category: "relojes",
+        brand: "Knock out",
+        price: "Consultar precio",
+        image: "Productos fotos/knockout4.jpg",
+        description: "Diseño urbano y moderno con caja plateada, cuadrante azul oscuro con índices plateados en relieve, calendario y correa de cuero azul marino con costuras al tono. Ideal para uso diario."
+    },
+
+    // --- RELOJES WILLIAMS ---
+    {
+        id: 14,
+        name: "Analógico Williams – Caja Dorada y Correa Negra",
+        category: "relojes",
+        brand: "Williams",
+        price: "Consultar precio",
+        image: "Productos fotos/Williams1.jpg",
+        description: "Diseño clásico y minimalista de la marca Williams con caja dorada, cuadrante claro de textura fina, agujas e indicadores dorados y correa negra texturada. Ideal para uso diario o formal."
+    },
+
+    // --- RELOJES OKUSAI ---
+    {
+        id: 14,
+        name: "Okusai Classic Gold",
+        category: "relojes",
+        brand: "Okusai",
+        price: "Consultar precio",
+        image: "Productos fotos/okusai1.jpg",
+        description: "Reloj clásico Okusai con caja dorada, esfera clara con números arábigos y correa marrón texturada, ideal para un estilo elegante y cotidiano."
+    },
+
+    // --- RELOJES ORIENT ---
+    {
+        id: 15,
+        name: "Orient Automático Acero 21 Jewels 3 Estrellas",
+        category: "relojes",
+        brand: "Orient",
+        price: "Consultar precio",
+        image: "Productos fotos/orient1.jpg",
+        description: "Reloj Orient automático de diseño clásico y elegante. Incorpora movimiento mecánico de 21 rubíes, caja y pulsera de acero inoxidable, junto con una esfera de excelente legibilidad. Un modelo que combina tradición relojera, distinción y funcionalidad."
+    },
+    {
+        id: 16,
+        name: "Orient Three Star Crystal Automatic Day-Date",
+        category: "relojes",
+        brand: "Orient",
+        price: "Consultar precio",
+        image: "Productos fotos/orient2.jpg",
+        description: "Reloj Orient de estilo clásico y refinado. Su esfera presenta indicadores metálicos, calendario de día y fecha, y movimiento de diseño tradicional. Cuenta con caja y pulsera de acero inoxidable, ideal para un look elegante y atemporal."
+    },
 
     // --- LENTES INTELIGENTES ---
     {
         id: 32,
         name: "AI Glasses AIMB-G2",
-        category: "tecnologia",
-        brand: "AIMB",
+        category: "lentes",
+        brand: "AI Glasses",
         price: "Consultar precio",
-        image: "https://ohosunshine.com/cdn/shop/files/Edge__Matt_Black_Blue_Mirror_Polarized_Lenses_128GB.jpg?v=1794297231&width=5760",
+        image: "Productos fotos/lentes1.webp",
         description: "Cámara, audio e inteligencia artificial en un diseño liviano y moderno. Una nueva manera de conectarte con el mundo.",
     },
 ];
